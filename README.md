@@ -1,2 +1,14 @@
 # google-patent-scraper
-Google Patents BigQuery is a Python-based data retrieval, transformation, and display pipeline that takes a Google Patent ID, queries patent records from Google BigQuery, normalizes and arranges the extracted fields then temporarily stores the structured data into MySQL, and presents the results
+# google-patent-scraper
+
+Takes up to 10 patent IDs, scrapes their pages on Google Patents
+using Playwright, stores the details in MySQL and prints them as tables.
+The tables are cleared on each round.
+
+`patent id only.py` is a separate script that loads patent IDs
+from Google BigQuery into MySQL.
+
+Needs: playwright, mysql-connector-python, google-cloud-bigquery,
+and existing MySQL tables.
+
+Run: `python main.py`
